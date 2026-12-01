@@ -1,0 +1,24 @@
+{
+  "name": "ci-cd",
+  "version": "1.0.0",
+  "description": "A hands-on walkthrough to see CI/CD actually run. Takes about 20 minutes.",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/suraj-ufx/CI-CD.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/suraj-ufx/CI-CD/issues"
+  },
+  "homepage": "https://github.com/suraj-ufx/CI-CD#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
